@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Something For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <video playsinline autoplay muted loop class="bg-video">
+            <source src="cat-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-text">
+            <h1><span id="typed-text"></span></h1>
+        </div>
+    </section>
+
+    <div class="timeline-container">
+        <h2>Chapters of Our Story</h2>
+
+        <div class="memory">
+            <div class="memory-icon">🐱‍💻</div>
+            <h3>The Interview Prep</h3>
+            <p>I was a nervous wreck, but you sat with me for hours, quizzing me and building my confidence. That job offer? It started with you.</p>
+        </div>
+
+        <div class="memory">
+            <div class="memory-icon">❤️‍🩹</div>
+            <h3>Healing</h3>
+            <p>You didn't just offer platitudes. You listened,  and reminded me of my own strength. Thank you for being my rock.</p>
+        </div>
+
+        
+    </div>
+
+    <section id="poem-section">
+        <div class="poem-content">
+            <h2>For You</h2>
+            <p>
+                In the quiet of dawn, your shadow leads,<br>
+                A compass carved from starlight's gentle creed.<br>
+                Through tangled paths where thorns of doubt entwine,<br>
+                Your steady hand has ever guided mine.
+            </p>
+            <p>
+                The years have stitched their stories on your skin,<br>
+                Each line a battle fought, a truth within.<br>
+                Like petals caught in winds that twist and soar,<br>
+                You bloom through storms, unbroken, evermore.
+            </p>
+            <p>
+                The mirror holds your gaze, both fierce and kind,<br>
+                A heart that guards the dreams we left behind.<br>
+                In laughter's echo, in the skies ahead,<br>
+                You are the one who always led.
+            </p>
+            <p>
+                No cage could hold the fire that you ignite,<br>
+                A beacon burning through the endless night.<br>
+                Though time may carve its weight on mortal clay,<br>
+                Your soul’s a flame that never fades away.
+            </p>
+            <p class="signature">With all my love,<br>Your Brother</p>
+        </div>
+        <a href="#" class="replay-button">Read it Again?</a>
+    </section>
+
+    <!-- Script for the typing animation library -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <!-- Our custom script, 'defer' ensures it runs after the HTML is ready -->
+    <script src="script.js" defer></script>
+</body>
+</html>

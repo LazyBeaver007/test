@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero-text {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 2rem 4rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero h1 {
+    color: white;
+    font-size: 4rem;
+}
+
+.typed-cursor {
+    color: #ffffff;
+    font-size: 4.5rem;
+}
+
+.timeline-container {
+    background-color: #f8f9fa;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.timeline-container h2 {
+    font-size: 3rem;
+    color: #343a40;
+    margin-bottom: 4rem;
+}
+
+.memory {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.memory.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.memory-icon {
+    font-size: 3rem;
+}
+
+.memory h3 {
+    font-size: 1.75rem;
+    color: #495057;
+    margin-top: 0.5rem;
+}
+
+.memory p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #6c757d;
+}
+
+#poem-section {
+    background-color: #212529;
+    color: #f8f9fa;
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.poem-content {
+    max-width: 700px;
+    margin: 0 auto 4rem auto;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1.2s ease-in, transform 1.2s ease-in;
+}
+
+.poem-content.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.poem-content h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-weight: normal;
+}
+
+.poem-content p {
+    font-family: 'Georgia', serif;
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.poem-content .signature {
+    text-align: right;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #adb5bd;
+}
+
+.replay-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border: 2px solid #f8f9fa;
+    color: #f8f9fa;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.replay-button:hover {
+    background-color: #f8f9fa;
+    color: #212529;
+}
